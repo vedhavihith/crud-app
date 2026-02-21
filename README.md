@@ -26,5 +26,18 @@ It includes secure user authentication, search functionality, pagination, and an
 - Git & GitHub
 
 ---
+## 📸 Screenshots
+
+### 🔐 Login Page
+![Login](screenshots/login.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🔍 Search Functionality
+![Search](screenshots/search.png)
+
+### 📄 Pagination
+![Pagination](screenshots/pagination.png)
 
 ## 📂 Project Structure
